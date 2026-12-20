@@ -4,6 +4,7 @@ An observation log about how similar ideas show up in AI programs. Each entry pa
 
 ## Research log
 
+- [JS-003 · What the return check cannot see](evidence/JS-003.md) — Probe the K132 stack with an undone edit, a shortened log, two callers and a crash. [Reproduce the 4 probes](tests/check_recovery.py).
 - [JS-002 · A Tangent can open a Tangent](evidence/JS-002.md) — Trace the E.V.E. transcript through the K132 stack and compare it with Amazon Q and Kiro. [Reproduce the 12 depth tests](tests/check_tangent.py).
 - [JS-001 · Continuous observation and action](#js-001--can-the-agent-keep-watching-while-it-acts) — Compare Jane’s START experiment with Skydive.
 
