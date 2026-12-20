@@ -2,6 +2,11 @@
 
 An observation log about how similar ideas show up in AI programs. Each entry pairs dated sources with a specific behavior and identifies what the comparison can establish.
 
+## Research log
+
+- [JS-002 · A Tangent can open a Tangent](evidence/JS-002.md) — Trace the E.V.E. transcript through the K132 stack and compare it with Amazon Q and Kiro. [Reproduce the 12 depth tests](tests/check_tangent.py).
+- [JS-001 · Continuous observation and action](#js-001--can-the-agent-keep-watching-while-it-acts) — Compare Jane’s START experiment with Skydive.
+
 ## JS-001 · Can the agent keep watching while it acts?
 
 **Recorded December 20, 2026** · [Jane EMU](https://github.com/DavidWise01/jane-emu/tree/1614c5c444d05421c319a2ae127befe302cc56da/jane) × [OpenAI Skydive](https://openai.com/index/meet-skydive/)
