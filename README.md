@@ -4,6 +4,7 @@ An observation log about how similar ideas show up in AI programs. Each entry pa
 
 ## Research log
 
+- [JS-007 · Redundant self-improvement](evidence/JS-007.md) — Learn from button history and visible motion, then test whether both can fail together. [Results](evidence/JS-007/summary.json).
 - [JS-006 · Memory inheritance when perception changes](evidence/JS-006.md) — Recheck inherited moves and replay full routes from power-on. [Run the experiment](tests/check_inheritance.cjs) · [Five seeds](evidence/JS-006/summary.json).
 - [JS-005 · Jane’s cortex from observation to action](evidence/JS-005.md) — Trace controller ownership and replay the entire map across a change in perception. [Probe](tests/check_cortex.cjs) · [Results](evidence/JS-005-run.json).
 - [JS-004 · Who owns the controls when a plan comes back?](evidence/JS-004.md) — Add owners and a complete open record to the test kernel, then ask the same question of Jane EMU's planner and Skydive. [Reproduce](tests/check_owned.py).

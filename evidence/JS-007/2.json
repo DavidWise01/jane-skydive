@@ -1,0 +1,192 @@
+{
+  "seed": 2,
+  "eye": 1,
+  "history": [
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 0,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 1,
+      "to": "nl11l90.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 0,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 1,
+      "to": "nl11l90.0.0:-"
+    }
+  ],
+  "visual": [
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 32,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 16,
+      "to": "nl11l90.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 32,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 16,
+      "to": "nl11l90.0.0:-"
+    }
+  ],
+  "gates": [
+    {
+      "k": "nl11l92.0.0:-",
+      "gate": {
+        "seen": 6,
+        "incumbentWrong": 3,
+        "proposedWrong": 0,
+        "mismatched": 0,
+        "promote": true
+      },
+      "flipped": {
+        "seen": 6,
+        "incumbentWrong": 3,
+        "proposedWrong": 6,
+        "mismatched": 6,
+        "promote": false
+      }
+    }
+  ],
+  "active": {
+    "saved": 34,
+    "paths": 1,
+    "visionOnly": 1,
+    "routeCalls": 0
+  },
+  "learned": [
+    [
+      "nl11l92.0.0:-",
+      {
+        "H": {
+          "0": "nl11l92.0.0:-",
+          "1": "nl11l90.0.0:-"
+        },
+        "V": {
+          "16": "nl11l90.0.0:-",
+          "32": "nl11l92.0.0:-"
+        }
+      }
+    ]
+  ],
+  "metrics": {
+    "trials": 578,
+    "originalWrong": 2,
+    "wrong": 0,
+    "context": 34,
+    "hWrong": 0,
+    "vWrong": 0,
+    "held": 0
+  },
+  "edits": [
+    {
+      "from": "1d6rn0loff0.0.0:-",
+      "first": 8,
+      "k": "nl11l92.0.0:-",
+      "a": 8,
+      "base": "nl11l92.0.0:-",
+      "h": "nl11l90.0.0:-",
+      "v": "nl11l90.0.0:-",
+      "delta": 16,
+      "answer": "nl11l90.0.0:-",
+      "actual": "nl11l90.0.0:-"
+    },
+    {
+      "from": "nl11l92.0.0:-",
+      "first": 8,
+      "k": "nl11l92.0.0:-",
+      "a": 8,
+      "base": "nl11l92.0.0:-",
+      "h": "nl11l90.0.0:-",
+      "v": "nl11l90.0.0:-",
+      "delta": 16,
+      "answer": "nl11l90.0.0:-",
+      "actual": "nl11l90.0.0:-"
+    }
+  ],
+  "faults": {
+    "trials": 34,
+    "noH": 34,
+    "noV": 34,
+    "flipHolds": 68,
+    "flipRecovers": 68,
+    "bothLostHold": 34,
+    "commonWrong": 34,
+    "commonRejected": 34
+  },
+  "gaps": [
+    {
+      "gap": 0,
+      "depth": 1,
+      "trials": 8,
+      "correct": 8
+    },
+    {
+      "gap": 1,
+      "depth": 2,
+      "trials": 8,
+      "correct": 8
+    },
+    {
+      "gap": 2,
+      "depth": 3,
+      "trials": 8,
+      "correct": 8
+    },
+    {
+      "gap": 4,
+      "depth": 5,
+      "trials": 8,
+      "correct": 8
+    },
+    {
+      "gap": 8,
+      "depth": 9,
+      "trials": 8,
+      "correct": 8
+    }
+  ],
+  "longWait": [
+    {
+      "k": "nl11l92.0.0:-",
+      "frames": 1800,
+      "h": "nl11l92.0.0:-",
+      "v": "nl11l90.0.0:-",
+      "delta": 16,
+      "answer": null,
+      "fallback": "nl11l90.0.0:-",
+      "actual": "nl11l90.0.0:-"
+    }
+  ],
+  "saved": {
+    "checked": 34,
+    "wrong": 0,
+    "reachable": 1,
+    "exactPaths": 1,
+    "rooms": 2,
+    "missing": [],
+    "failed": []
+  },
+  "walk": {
+    "land": 0,
+    "miss": 0,
+    "live": 12
+  },
+  "originalTargets": 1
+}

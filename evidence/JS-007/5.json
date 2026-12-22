@@ -1,0 +1,93 @@
+{
+  "seed": 5,
+  "eye": 2,
+  "history": [
+    {
+      "key": "nl11l92.0.0:10,6",
+      "feature": 0,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 1,
+      "to": "nl11l90.0.0:3,5"
+    },
+    {
+      "key": "nl11l92.0.0:17,6",
+      "feature": 0,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 1,
+      "to": "nl11l90.0.0:3,5"
+    }
+  ],
+  "visual": [
+    {
+      "key": "nl11l92.0.0:13,6",
+      "feature": 32,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 16,
+      "to": "nl11l90.0.0:3,5"
+    },
+    {
+      "key": "nl11l92.0.0:21,6",
+      "feature": 32,
+      "to": "nl11l92.0.0:-"
+    },
+    {
+      "key": "nl11l92.0.0:-",
+      "feature": 16,
+      "to": "nl11l90.0.0:3,5"
+    }
+  ],
+  "gates": [],
+  "active": {
+    "saved": 103,
+    "paths": 9,
+    "visionOnly": 0,
+    "routeCalls": 0
+  },
+  "learned": [],
+  "metrics": {
+    "trials": 754,
+    "originalWrong": 0,
+    "wrong": 0,
+    "context": 0,
+    "hWrong": 0,
+    "vWrong": 0,
+    "held": 0
+  },
+  "edits": [],
+  "faults": {
+    "trials": 0,
+    "noH": 0,
+    "noV": 0,
+    "flipHolds": 0,
+    "flipRecovers": 0,
+    "bothLostHold": 0,
+    "commonWrong": 0,
+    "commonRejected": 0
+  },
+  "gaps": [],
+  "longWait": [],
+  "saved": {
+    "checked": 103,
+    "wrong": 0,
+    "reachable": 9,
+    "exactPaths": 9,
+    "rooms": 3,
+    "missing": [],
+    "failed": []
+  },
+  "walk": {
+    "land": 12,
+    "miss": 0,
+    "live": 11
+  },
+  "originalTargets": 9
+}

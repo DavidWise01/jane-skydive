@@ -1,0 +1,111 @@
+{
+  "seeds": [
+    {
+      "seed": 1,
+      "pairs": 1062,
+      "edits": 0,
+      "models": 0,
+      "activeSaved": 130,
+      "activeTargets": 13
+    },
+    {
+      "seed": 2,
+      "pairs": 578,
+      "edits": 2,
+      "models": 1,
+      "activeSaved": 34,
+      "activeTargets": 1
+    },
+    {
+      "seed": 3,
+      "pairs": 709,
+      "edits": 0,
+      "models": 0,
+      "activeSaved": 101,
+      "activeTargets": 11
+    },
+    {
+      "seed": 4,
+      "pairs": 578,
+      "edits": 2,
+      "models": 1,
+      "activeSaved": 34,
+      "activeTargets": 1
+    },
+    {
+      "seed": 5,
+      "pairs": 754,
+      "edits": 0,
+      "models": 0,
+      "activeSaved": 103,
+      "activeTargets": 9
+    }
+  ],
+  "metrics": {
+    "trials": 3681,
+    "originalWrong": 4,
+    "wrong": 0,
+    "context": 68,
+    "hWrong": 0,
+    "vWrong": 0,
+    "held": 0
+  },
+  "active": {
+    "saved": 402,
+    "paths": 35,
+    "visionOnly": 2,
+    "routeCalls": 0
+  },
+  "faults": {
+    "trials": 68,
+    "noH": 68,
+    "noV": 68,
+    "flipHolds": 136,
+    "flipRecovers": 136,
+    "bothLostHold": 68,
+    "commonWrong": 68,
+    "commonRejected": 68
+  },
+  "validation": {
+    "candidates": 2,
+    "promoted": 2,
+    "corruptedPromoted": 0,
+    "trials": 12,
+    "before": 6,
+    "after": 0
+  },
+  "gaps": [
+    {
+      "gap": 0,
+      "depth": 1,
+      "trials": 16,
+      "correct": 16
+    },
+    {
+      "gap": 1,
+      "depth": 2,
+      "trials": 16,
+      "correct": 16
+    },
+    {
+      "gap": 2,
+      "depth": 3,
+      "trials": 16,
+      "correct": 16
+    },
+    {
+      "gap": 4,
+      "depth": 5,
+      "trials": 16,
+      "correct": 16
+    },
+    {
+      "gap": 8,
+      "depth": 9,
+      "trials": 16,
+      "correct": 16
+    }
+  ],
+  "timeouts": 2,
+  "correctReplays": 2
+}
