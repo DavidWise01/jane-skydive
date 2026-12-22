@@ -4,6 +4,7 @@ An observation log about how similar ideas show up in AI programs. Each entry pa
 
 ## Research log
 
+- [JS-012 · What should Jane keep?](evidence/JS-012.md) — Test selective admission, the cost of bypass and a failed single replay. [Results](evidence/JS-012.json).
 - [JS-011 · The cost of forgetting](evidence/JS-011.md) — Vary memory capacity, revisit order and eviction policy while testing the one-byte change. [Results](evidence/JS-011.json).
 - [JS-010 · One byte, two memories](evidence/JS-010.md) — Verify once, reuse exact requests and measure when checking costs more than replay. [Results](evidence/JS-010.json).
 - [JS-009 · Can Jane trust a borrowed timer?](evidence/JS-009.md) — Check four changed deadlines and two temporary exceptions against fresh replay. [Results](evidence/JS-009.json).
