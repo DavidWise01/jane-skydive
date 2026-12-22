@@ -1,0 +1,155 @@
+## new-reason
+  LIT  composition (sheet x sheet x ...) agrees with breadth-first search on 2400/2400 questions over 400 random graphs
+  LIT  seal = v'Fw two ways on 400 sheets: 400/400 agree
+  LIT  known-bad: a reaches c in 2 doors; delete the b->c door and the answer becomes -1 (must change)
+  disclosed: two different 4-room sheets with the same seal [12,20,23] and [20,30] both seal 91 (the seal is a checksum, not a fingerprint)
+  the user's run (rebuilt):
+    ISLAND  find a door to h i saw it but never walked in  
+    ISLAND  find a door to i i saw it but never walked in  
+    ISLAND  find a door to j i saw it but never walked in  
+    INTRO   the game ran 6 rooms by itself try start in a to skip it  (1,2) (2,3) (3,4) (4,5) (5,6) (5,7)
+  LIT  on the user's run she recommends the 3 islands h i j first, then skipping the 6-room intro with START in a
+  pressed doors a>b>c:
+    ONEWAY  save before a to b there is no way back  (1,2)
+    ONEWAY  save before b to c there is no way back  (2,3)
+    REFLEX  train the reflex to c 2 doors from a  
+  LIT  a one-way pressed route gets SAVE-BEFORE for each door and REFLEX to the newest room c, citing addresses
+  known-bad (all open both ways, nothing untried): REFLEX train the reflex to c 2 doors from a
+  LIT  known-bad for silence: a sheet with nothing open must not invent islands, one-way doors or intros (only REFLEX/NONE may speak)
+  LIT  every recommendation round-trips through the ±13 code
+  rooms: a=1d6rn0loff0.0.0  b=nl11l92.0.0  c=nl11l90.0.0 · facts [[0,1],[1,2]] · seal 34
+   JANE: i know 3 rooms and 2 doors   ⇢ 9 0 11 -13 -12 -4 0 .02.26 0 -9 -12 -12 13 -8 0 1 -13 4 0 .02.25 0 4 -12 -12 -9 -8
+   JANE: a reaches c in 2 doors   ⇢ 1 0 -9 5 1 3 8 5 -8 0 3 0 9 -13 0 .02.25 0 4 -12 -12 -9 -8
+   JANE: no way back from b c   ⇢ -13 -12 0 -4 1 -2 0 2 1 3 11 0 6 -9 -12 13 0 2 0 3
+  LIT  on the cartridge she named 3 rooms and 2 doors from her own map, starting in room a
+  LIT  every conclusion round-trips through the ±13 code
+  LIT  she concludes the room the level is in (c, truth read only here) is reachable from power-on: 2 doors
+  witnessed: self f45 · PRESS f1545
+   JANE: i know 3 rooms and 2 doors
+   JANE: a reaches c in 2 doors
+   JANE: no way back from b c
+   JANE: the game moved me by itself a to b
+  LIT  settled room changes: 2 in 2400 frames (with no learned noise mask the same run flickered 149 times); before any press 1, all called 'by itself'; 1 credited to the two START presses
+  LIT  known-bad: the same run with every change marked pressed reports nothing moving by itself
+  LIT  known-bad for the bug the page caught: pressed at 100, room changes at 105, presses keep coming; the change must still be credited to a press
+  LIT  a room seen with no door in or out is named as such: i saw c but never a door in or out
+  on the cartridge:
+    FRONTIERexplore c it has 265 presses i never tried
+    ONEWAY  save before a to b there is no way back
+    ONEWAY  save before b to c there is no way back
+    REFLEX  train the reflex to c 2 doors from a
+  LIT  on the cartridge her top recommendation is to explore the room with the most untried presses: explore c it has 265 presses i never tried
+  15 LIT / 0 DEAD
+
+## new-n13
+  LIT  1  all 256 byte values have a code that reads back as the same byte: 256/256 (ASCII round-trip through text 256/256; bytes 128-255 only appear inside UTF-8)
+  LIT  2  10000/10000 random strings (capitals, digits, punctuation, accents, CJK, emoji, newlines) survive encode -> decode
+  LIT  3  flipping every sign = Atbash on 2000/2000 strings, and flipping twice gives back the original: 2000/2000
+  LIT  4  a..z = 1 2 3 4 5 6 7 8 9 10 11 12 13 -13 -12 -11 -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 · space = 0 · "Jane, go to World 1! ✓" = .03.23 1 -13 5 .02.19 0 7 -12 0 -7 -12 0 .04.10 -12 -9 12 4 0 .02.24 .02.08 0 .09.19 .07.01 .06.18
+  LIT  known-bad: a decoder that drops the minus sign round-trips 728/2000 (must be far fewer)
+  5 LIT / 0 DEAD
+
+## new-track
+  explored 3229 frames; on the map: true; her tiles known: 6,1
+  LIT  her marks match the truth within 2 px on 3000/3000 found frames (constant offset centre-to-corner: 8,24)
+  LIT  she found herself on 3000/3000 frames
+  speeds from her own marks (px/frame): RIGHT 0.35,-0.04 (n=552) · LEFT -0.42,0.00 (n=504) · DOWN 0.03,0.40 (n=696) · UP -0.01,-0.39 (n=624) · none 0.00,-0.02 (n=623)
+  LIT  RIGHT moves her +x, LEFT -x, DOWN +y, UP -y (measured from her marks, not told)
+  grid: 1 room(s); visited 177 of 61440 pixels in nl11l90.0.0; 352 distinct 1-px moves kept sparse (of 256*240*256*240 = 3.77e+9 cells)
+  LIT  known-bad: marking the walker instead of her matches the truth on only 80/3000 frames (must be under half)
+  layers: R 177 px been · G 176 px moved-by-press · B 29 px moved-with-nothing-down
+  LIT  B is real: this cartridge finishes a step by itself after you let go, and 29 pixels were reached with nothing pressed
+  LIT  known-bad: the same kind of run with every frame labelled 'nothing pressed' puts nothing in G (0 px)
+  (expected DEAD, kept visible: the NES draws sprites on whole pixels; a 1/3-px position can only be guessed from motion)
+  DEAD the 1/3-px guess adds position information on this cartridge: whole-pixel marks miss the truth by 0.171 px, the 1/3-px guess by 0.237 px (must be smaller)
+  6 LIT / 1 DEAD
+
+## new-trio
+NAV        places  10.0 ±  2.4 (min 7)  steps as predicted 0/228
+TRIO       places  10.0 ±  2.4 (min 7)  steps as predicted 0/228
+NAV-LIAR   places  10.0 ±  2.4 (min 7)  steps as predicted 0/228
+TRIO-LIAR  places  10.0 ±  2.4 (min 7)  steps as predicted 0/228
+TRIO       Jane: made 0, kept 0, refused 0 · Toph: made 0, kept 0, refused 0 · Patricia: made 0, kept 0, refused 0
+TRIO-LIAR  Jane: made 0, kept 0, refused 0 · Toph: made 0, kept 0, refused 0 · Patricia: made 0, kept 0, refused 0
+  DEAD countdown: every agent runs -6 -4 -2 0 in order, lap after lap (Jane  · Toph  · Patricia )
+  DEAD never two agents at d 0 on the same tick (max NaN)
+  DEAD every agent's work is checked by another (checks made: 0, 0, 0)
+  LIT  honest trio refuses almost nothing (0 of 0; a refusal is a claim the next agent could not reproduce, and the audit below shows the map stays right)
+  DEAD TRIO steps land as predicted (0/228)
+  LIT  KNOWN-BAD one liar alone: real steps miss (228 of 228)
+  DEAD liar inside the trio: Patricia refuses Toph's false claims (0 refused; the 0 kept name the wrong button but lead where they say)
+  LIT  audit, every map entry re-pressed on a fresh console: TRIO 0 wrong of 0, TRIO-LIAR 0 of 0
+  FINDING  the single agent's own map (no liar, no checking): 0 wrong of 0 entries. It writes a press down from wherever it stands; the trio's check re-presses from the saved state, so it cannot.
+  DEAD KNOWN-BAD audit catches the lone liar's map (0 wrong of 0)
+  DEAD liar inside the trio: every real step still lands (0/228)
+  TRIO vs NAV at the same frames: 10.0 vs 10.0 places (the checking costs frames)
+{"seeds":3,"total":36000,"budget":800,"sec":16,"rows":[{"k":"NAV","places":10,"sd":2.449489742783178,"min":7,"landed":0,"missed":228},{"k":"TRIO","places":10,"sd":2.449489742783178,"min":7,"landed":0,"missed":228},{"k":"NAV-LIAR","places":10,"sd":2.449489742783178,"min":7,"landed":0,"missed":228},{"k":"TRIO-LIAR","places":10,"sd":2.449489742783178,"min":7,"landed":0,"missed":228}]}
+  3 LIT / 7 DEAD
+
+## pool-retest
+{"eye":"screen","seed":1,"s1Entered":-1,"poolPlaces":33,"poolMB":0.9,"in":{"ok":true,"places":33,"checked":6},"withPool":8109,"noPool":-1,"tampered":{"ok":false,"why":"press 8 from a remembered place landed somewhere else (0/6 checked before it)"},"otherEye":{"ok":false,"why":"no pool for this eye"}}
+{"eye":"screen","seed":2,"s1Entered":-1,"poolPlaces":34,"poolMB":1,"in":{"ok":true,"places":34,"checked":6},"withPool":7496,"noPool":14849,"tampered":{"ok":false,"why":"press 129 from a remembered place landed somewhere else (0/6 checked before it)"},"otherEye":{"ok":false,"why":"no pool for this eye"}}
+{"eye":"track","seed":1,"s1Entered":-1,"poolPlaces":3,"poolMB":0.1,"in":{"ok":true,"places":3,"checked":0},"withPool":14452,"noPool":20697,"tampered":{"ok":true,"places":3,"checked":0},"otherEye":{"ok":false,"why":"no pool for this eye"}}
+{"eye":"track","seed":2,"s1Entered":-1,"poolPlaces":27,"poolMB":0.8,"in":{"ok":true,"places":27,"checked":0},"withPool":28962,"noPool":-1,"tampered":{"ok":true,"places":27,"checked":0},"otherEye":{"ok":false,"why":"no pool for this eye"}}
+  LIT  screen seed 1: the pool came back and passed its check (33 places, 6 presses re-checked)
+  LIT  screen seed 1: from power-on WITH the pool she got into the level at frame 8109, without it -1
+  LIT  screen seed 1: known-bad, tampered pool refused (press 8 from a remembered place landed somewhere else (0/6 checked before it))
+  LIT  screen seed 1: known-bad, the other eye's pool refused (no pool for this eye)
+  LIT  screen seed 2: the pool came back and passed its check (34 places, 6 presses re-checked)
+  LIT  screen seed 2: from power-on WITH the pool she got into the level at frame 7496, without it 14849
+  LIT  screen seed 2: known-bad, tampered pool refused (press 129 from a remembered place landed somewhere else (0/6 checked before it))
+  LIT  screen seed 2: known-bad, the other eye's pool refused (no pool for this eye)
+  LIT  track seed 1: the pool came back and passed its check (3 places, 0 presses re-checked)
+  LIT  track seed 1: from power-on WITH the pool she got into the level at frame 14452, without it 20697
+  DEAD track seed 1: known-bad, tampered pool refused (undefined)
+  LIT  track seed 1: known-bad, the other eye's pool refused (no pool for this eye)
+  LIT  track seed 2: the pool came back and passed its check (27 places, 0 presses re-checked)
+  LIT  track seed 2: from power-on WITH the pool she got into the level at frame 28962, without it -1
+  DEAD track seed 2: known-bad, tampered pool refused (undefined)
+  LIT  track seed 2: known-bad, the other eye's pool refused (no pool for this eye)
+{"sec":148}
+  14 LIT / 2 DEAD
+
+## new-memory
+  LIT  1  both cores' running memory identical (RAM, OAM, VRAM, palette) on 300/300 frames
+  LIT  1  known-bad: the WASM view read 1 byte off matches on 0/300 frames (must be 0)
+  LIT  2  self from the sprite table within 1 px of the player's sprite: 60/60
+  LIT  2  known-bad: the sprite table read 1 byte off: 0/60 (must be under half)
+  LIT  3  the walker tagged MOVER on 236/236 frames (need ≥95%)
+  LIT  3  the walker's {{x,y}} within 1 px of its RAM position on 236/236 frames (need ≥95%)
+  LIT  3  d/dt has the sign of the real change in distance on 234/234 frames (need ≥95%)
+  7 LIT / 0 DEAD
+
+## new-rays
+{"good":{"wall":240,"wallOK":240,"found":59,"foundOK":59,"los":59,"losOK":59,"cells":60},"bad":{"wall":240,"wallOK":16,"found":59,"foundOK":51,"los":51,"losOK":42,"cells":60}}
+  LIT  walls: 240/240 straight rays stop within 5 px of the real wall (one 4-px cell; she can't see under her own sprite) (100.0%, need ≥95%), from 60 squares
+  LIT  object: the level panel found within 8 px from 59/59 squares (100.0%, need ≥95%)
+  LIT  line of sight to the panel agrees with the maze 59/59 (100.0%, need ≥90%)
+  LIT  known-bad, rays cast 40 px off: the wall check FAILS (16/240, 6.7%)
+  LIT  snap: from a guess up to 16 px off, the rays start within 6 px of the player's sprite middle (her cells are 4 px) 59/59 (need ≥95%)
+  5 LIT / 0 DEAD
+
+## reflex-retest
+  explored: into the level at frame 12420, map 54 places
+  LIT  1  goal chosen from her map: nl11l90.0.0:3,21 (inside the level: true)
+  training: [{"round":0,"examples":456,"loss":0.161},{"round":1,"examples":935,"loss":0.01},{"round":2,"examples":1385,"loss":0.002},{"round":3,"examples":1832,"loss":0.001},{"round":4,"examples":2290,"loss":0}] · 42.2 s
+  LIT  2  the reflex ALONE got into the level 20/20 times from power-on (random 0-30 frame wait, 5% sticky presses) · steps [38,37,39,38,37,38,37,37,37,37,37,38,39,40,37,38,37,38,37,39]
+  LIT  3  a decision costs 0.091 ms (a frame is 16.7 ms)
+  LIT  known-bad: an untrained network got in 0/20 times (must be <= 2)
+  122 s · 4 LIT / 0 DEAD
+
+## earlier-track
+plain TRACK      places  35.0 (min 20)  map 50  steps as predicted 66/2064  tracking $00 $01 $08 $0a $0f $1f8 $1f9 $200 $203  surprises 2  dropped as scratch $0b
+plain PIXEL      places  66.5 (min 64)  map 79  steps as predicted 345/2136
+plain RANDOM     places  56.5 (min 52)  map -  steps as predicted 0/0
+animated TRACK   places  32.0 (min 21)  map 58  steps as predicted 59/2108  tracking $00 $01 $08 $0a $0f $1f8 $1f9 $200 $203  surprises 2  dropped as scratch $0b
+animated PIXEL   places  27.0 (min 25)  map 484  steps as predicted 0/2136
+animated RANDOM  places  56.5 (min 52)  map -  steps as predicted 0/0
+  LIT  it found the position bytes on its own ($00 x and $01 y tracked; the frame counter $09 not)
+  DEAD animated maze: TRACK beats RANDOM in every seed (min 21 vs max 61)
+  LIT  KNOWN-BAD animated maze: the pixel eye falls apart (27.0 places vs TRACK 32.0)
+  DEAD plain maze: TRACK beats RANDOM in every seed (min 20 vs max 61)
+  DEAD TRACK steps land as predicted on both mazes
+{"seeds":2,"total":20000,"budget":800,"sec":151}
+  2 LIT / 3 DEAD
+

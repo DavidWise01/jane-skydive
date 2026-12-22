@@ -1,0 +1,143 @@
+{
+  "revisions": [
+    {
+      "ver": 0,
+      "now": 1,
+      "before": {
+        "count": 8,
+        "miss": 0
+      },
+      "after": {
+        "count": 8,
+        "miss": 0
+      }
+    },
+    {
+      "ver": 1,
+      "now": 2,
+      "before": {
+        "count": 42,
+        "miss": 1
+      },
+      "after": {
+        "count": 42,
+        "miss": 36
+      }
+    }
+  ],
+  "spent": 9812,
+  "frames": 630,
+  "places": 14,
+  "rooms": 3,
+  "agents": [
+    {
+      "name": "Jane",
+      "made": 157,
+      "checked": 156,
+      "ok": 152,
+      "bad": 0
+    },
+    {
+      "name": "Toph",
+      "made": 157,
+      "checked": 152,
+      "ok": 152,
+      "bad": 0
+    },
+    {
+      "name": "Patricia",
+      "made": 161,
+      "checked": 152,
+      "ok": 156,
+      "bad": 0
+    }
+  ],
+  "tally": {
+    "land": 20,
+    "miss": 0,
+    "live": 10
+  },
+  "audit": {
+    "edges": 128,
+    "wrong": 34,
+    "jsEdges": 34,
+    "jsWrong": 17,
+    "disagree": 0,
+    "bySource": {
+      "1d6rn0loff0.0.0:-": 17,
+      "nl11l92.0.0:1,6": 17
+    },
+    "failures": [
+      {
+        "from": "1d6rn0loff0.0.0:-",
+        "a": 64,
+        "to": "nl11l92.0.0:1,6",
+        "got": "nl11l92.0.0:7,6",
+        "gotJS": "nl11l92.0.0:7,6"
+      },
+      {
+        "from": "1d6rn0loff0.0.0:-",
+        "a": 128,
+        "to": "nl11l92.0.0:1,6",
+        "got": "nl11l92.0.0:7,6",
+        "gotJS": "nl11l92.0.0:7,6"
+      }
+    ],
+    "aliases": 64,
+    "example": {
+      "from": "nl11l90.0.0:3,5",
+      "actions": [
+        64,
+        16
+      ],
+      "to": "nl11l90.0.0:3,5"
+    }
+  },
+  "timed": [
+    {
+      "press": null,
+      "credited": false
+    },
+    {
+      "press": -31,
+      "credited": false
+    },
+    {
+      "press": -30,
+      "credited": true
+    },
+    {
+      "press": 15,
+      "credited": true
+    },
+    {
+      "press": 300,
+      "credited": true
+    },
+    {
+      "press": 301,
+      "credited": false
+    }
+  ],
+  "disconnectedIntro": true,
+  "pool": {
+    "eligible": 94,
+    "before": {
+      "ok": true,
+      "checked": 6,
+      "places": 14,
+      "eyeVotes": 2
+    },
+    "otherSample": {
+      "ok": true,
+      "checked": 6,
+      "places": 14,
+      "eyeVotes": 2
+    },
+    "touched": {
+      "ok": false,
+      "places": 0,
+      "eyeVotes": 2
+    }
+  }
+}

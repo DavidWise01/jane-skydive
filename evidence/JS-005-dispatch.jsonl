@@ -1,0 +1,6 @@
+{"age":2999,"on":true,"rfx":null,"running":true,"calls":["oneFrame"],"dirty":true}
+{"age":3000,"on":true,"rfx":null,"running":true,"calls":["navTick"],"dirty":false}
+{"age":0,"on":false,"rfx":"play","running":true,"calls":["rfxTick"],"dirty":false}
+{"age":0,"on":false,"rfx":"train","running":true,"calls":["rfxTick"],"dirty":false}
+{"age":0,"on":false,"rfx":"play","running":false,"calls":[],"dirty":false}
+{"age":3001,"on":false,"rfx":null,"running":true,"calls":["oneFrame"],"dirty":false}
