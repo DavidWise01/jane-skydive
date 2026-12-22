@@ -1,0 +1,302 @@
+{
+  "id": "JS-010",
+  "janeEmu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+  "totals": {
+    "requests": 2310,
+    "hit": 1540,
+    "admit": 770,
+    "wrong": 0,
+    "baselineFrames": 23100,
+    "dualFrames": 15400
+  },
+  "passes": [
+    {
+      "name": "cold",
+      "requests": 770,
+      "hit": 0,
+      "admit": 770,
+      "wrong": 0,
+      "baselineFrames": 7700,
+      "dualFrames": 15400
+    },
+    {
+      "name": "reverse",
+      "requests": 770,
+      "hit": 770,
+      "admit": 0,
+      "wrong": 0,
+      "baselineFrames": 7700,
+      "dualFrames": 0
+    },
+    {
+      "name": "interleaved",
+      "requests": 770,
+      "hit": 770,
+      "admit": 0,
+      "wrong": 0,
+      "baselineFrames": 7700,
+      "dualFrames": 0
+    }
+  ],
+  "byWorld": [
+    {
+      "variant": 7,
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": 5,
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": 9,
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": 6,
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": 8,
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": "window",
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    },
+    {
+      "variant": "needle",
+      "admit": 110,
+      "hit": 220,
+      "wrong": 0
+    }
+  ],
+  "entries": 770,
+  "encodedKeyBytes": 16157708,
+  "controls": {
+    "viewAndAction": {
+      "hits": 769,
+      "wrong": 533,
+      "entries": 1
+    },
+    "ageHistoryAction": {
+      "hits": 660,
+      "wrong": 50,
+      "entries": 110
+    },
+    "stateAction": {
+      "hits": 566,
+      "wrong": 8,
+      "entries": 204
+    }
+  },
+  "exceptions": [
+    [
+      "cold",
+      7,
+      "admit",
+      "title"
+    ],
+    [
+      "cold",
+      5,
+      "admit",
+      "map"
+    ],
+    [
+      "cold",
+      9,
+      "admit",
+      "title"
+    ],
+    [
+      "cold",
+      6,
+      "admit",
+      "title"
+    ],
+    [
+      "cold",
+      8,
+      "admit",
+      "title"
+    ],
+    [
+      "cold",
+      "window",
+      "admit",
+      "map"
+    ],
+    [
+      "cold",
+      "needle",
+      "admit",
+      "map"
+    ],
+    [
+      "reverse",
+      "needle",
+      "hit",
+      "map"
+    ],
+    [
+      "reverse",
+      "window",
+      "hit",
+      "map"
+    ],
+    [
+      "reverse",
+      8,
+      "hit",
+      "title"
+    ],
+    [
+      "reverse",
+      6,
+      "hit",
+      "title"
+    ],
+    [
+      "reverse",
+      9,
+      "hit",
+      "title"
+    ],
+    [
+      "reverse",
+      5,
+      "hit",
+      "map"
+    ],
+    [
+      "reverse",
+      7,
+      "hit",
+      "title"
+    ],
+    [
+      "interleaved",
+      7,
+      "hit",
+      "title"
+    ],
+    [
+      "interleaved",
+      5,
+      "hit",
+      "map"
+    ],
+    [
+      "interleaved",
+      9,
+      "hit",
+      "title"
+    ],
+    [
+      "interleaved",
+      6,
+      "hit",
+      "title"
+    ],
+    [
+      "interleaved",
+      8,
+      "hit",
+      "title"
+    ],
+    [
+      "interleaved",
+      "window",
+      "hit",
+      "map"
+    ],
+    [
+      "interleaved",
+      "needle",
+      "hit",
+      "map"
+    ]
+  ],
+  "challenge": {
+    "age": 1285,
+    "changedBytes": 1,
+    "identicalSaves": true,
+    "unsafe": {
+      "hits": 1,
+      "wrong": 1,
+      "entries": 1
+    },
+    "trace": [
+      [
+        "original exception",
+        8,
+        "admit",
+        "map"
+      ],
+      [
+        "shifted exception",
+        8,
+        "admit",
+        "title"
+      ],
+      [
+        "original exception",
+        8,
+        "hit",
+        "map"
+      ],
+      [
+        "shifted exception",
+        8,
+        "hit",
+        "title"
+      ],
+      [
+        "original exception",
+        0,
+        "admit",
+        "title"
+      ],
+      [
+        "original exception",
+        0,
+        "hit",
+        "title"
+      ]
+    ],
+    "faults": [
+      [
+        "offline",
+        "hold",
+        0
+      ],
+      [
+        "disagree",
+        "hold",
+        0
+      ],
+      [
+        "normal",
+        "admit",
+        1
+      ],
+      [
+        "normal",
+        "hit",
+        1
+      ]
+    ]
+  }
+}

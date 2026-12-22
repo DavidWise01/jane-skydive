@@ -4,6 +4,7 @@ An observation log about how similar ideas show up in AI programs. Each entry pa
 
 ## Research log
 
+- [JS-010 · One byte, two memories](evidence/JS-010.md) — Verify once, reuse exact requests and measure when checking costs more than replay. [Results](evidence/JS-010.json).
 - [JS-009 · Can Jane trust a borrowed timer?](evidence/JS-009.md) — Check four changed deadlines and two temporary exceptions against fresh replay. [Results](evidence/JS-009.json).
 - [JS-008 · When a memory expires](evidence/JS-008.md) — Test START across three intro lengths with missing signals, a delayed clock and a borrowed deadline. [Cases](evidence/JS-008.json).
 - [JS-007 · Redundant self-improvement](evidence/JS-007.md) — Learn from button history and visible motion, then test whether both can fail together. [Results](evidence/JS-007/summary.json).
